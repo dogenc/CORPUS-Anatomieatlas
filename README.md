@@ -22,6 +22,7 @@
 **Der interaktive 3D-Anatomieatlas auf Deutsch & Latein – für Studium, Lehre und Praxis.**<br>
 Läuft komplett im Browser. Keine Installation, kein Konto, kein Tracking.
 
+[![Version](https://img.shields.io/badge/Version-1.1.0-2f5b68?style=for-the-badge)](desktop/package.json)
 ![Modelle](https://img.shields.io/badge/3D--Modelle-934-2f5b68?style=for-the-badge)
 ![Systeme](https://img.shields.io/badge/K%C3%B6rpersysteme-13-2f5b68?style=for-the-badge)
 ![Lehrpfade](https://img.shields.io/badge/Lehrpfade-8-2f5b68?style=for-the-badge)
@@ -29,6 +30,7 @@ Läuft komplett im Browser. Keine Installation, kein Konto, kein Tracking.
 ![Offline](https://img.shields.io/badge/PWA-offlinef%C3%A4hig-0e7c86?style=for-the-badge)
 <br>
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-4c9a6a?style=flat-square)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-172a36?style=flat-square&logo=javascript)](dist/app.js)
 ![Three.js](https://img.shields.io/badge/Three.js-0.180-000000?style=flat-square&logo=threedotjs)
 ![Kein Build](https://img.shields.io/badge/Build-nicht%20n%C3%B6tig-4c9a6a?style=flat-square)
 ![Daten](https://img.shields.io/badge/3D--Daten-CC%20BY--SA%202.1%20JP-ef9421?style=flat-square)
